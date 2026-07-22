@@ -1,0 +1,19 @@
+# 飞书真实凭据（仅保留本机副本）
+docs/feishu-mcp-config.json
+
+# 个人简历及其他个人材料
+cv/
+.uploads/
+
+# 本地环境变量与临时文件
+.env
+.env.*
+!.env.example
+*.tmp
+*.log
+
+# 操作系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

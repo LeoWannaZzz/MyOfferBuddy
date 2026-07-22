@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "feishu-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@larksuiteoapi/lark-mcp",
+        "mcp"
+      ],
+      "env": {
+        "APP_ID": "YOUR_APP_ID",
+        "APP_SECRET": "YOUR_APP_SECRET",
+        "user_access_token": "YOUR_USER_ACCESS_TOKEN"
+      }
+    }
+  }
+}

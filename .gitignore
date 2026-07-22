@@ -1,14 +1,16 @@
-# 飞书真实凭据（仅保留本机副本）
-docs/feishu-mcp-config.json
+# 用户与 Agent 在实际使用中生成的全部个人内容
+workspace/
 
-# 个人简历及其他个人材料
-cv/
+# 本地上传、Agent 状态和环境变量
 .uploads/
-
-# 本地环境变量与临时文件
+.agents/
 .env
 .env.*
 !.env.example
+
+# 运行缓存与临时文件
+__pycache__/
+*.py[cod]
 *.tmp
 *.log
 

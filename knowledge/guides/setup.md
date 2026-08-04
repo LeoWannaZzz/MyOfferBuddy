@@ -12,7 +12,7 @@
 请先阅读这个项目的 README.md 和 AGENTS.md。
 我想使用这套 AI 求职助手，请根据我当前的目标选择需要阅读的工作流文档。
 先了解我已经有哪些材料和想完成什么，再在 workspace 目录中建立本次使用所需的个人文件。
-公开的 docs、roles 和 templates 是可修改的参考，不要求机械执行。
+公开的 knowledge 知识库是可修改的参考，不要求机械执行。
 ```
 
 ## 二、选择入口
@@ -51,7 +51,7 @@
 
 ## 五、生成第一个个人 Skill
 
-Agent 应根据当前启用的角色，在 `workspace/skills/` 中建立对应的个性化 Skill。公共 `roles/` 只提供初始模板；用户确认的城市、岗位、薪资、红线、工具配置和实际纠偏经验都只写入本地 Skill。
+Agent 应根据当前启用的角色，在 `workspace/skills/` 中建立对应的个性化 Skill。公共 `knowledge/roles/` 只提供初始模板；用户确认的城市、岗位、薪资、红线、工具配置和实际纠偏经验都只写入本地 Skill。
 
 个人 Skill 推荐从一份 `SKILL.md` 开始，其中包含：
 
@@ -61,7 +61,7 @@ Agent 应根据当前启用的角色，在 `workspace/skills/` 中建立对应�
 - 当前角色反复使用的操作流程与安全边界。
 - 数据保存位置、交付方式和本轮结束时的检查项。
 
-不要一开始就拆出很多细碎 reference。只有主文档明显过长，且某组材料确实可以独立按需读取时再拆分。`agents/openai.yaml` 属于可选的界面展示元数据，不是工作流必需文件；这套本地路径式用法默认不创建它。可复制的最小示例见 `workspace.example/skills/personal-job-recommender/SKILL.md`。
+不要一开始就拆出很多细碎 reference。只有主文档明显过长，且某组材料确实可以独立按需读取时再拆分。`agents/openai.yaml` 属于可选的界面展示元数据，不是工作流必需文件；这套本地路径式用法默认不创建它。包含字段分层、状态流转和阶段边界的推荐实践见 `knowledge/workspace-example/skills/personal-job-recommender/SKILL.md`。
 
 首个 Skill 不需要覆盖未来所有情况。先记录已确认信息和本轮会反复使用的方法，后续再随真实反馈更新。
 

@@ -1,6 +1,9 @@
 # 用户与 Agent 在实际使用中生成的全部个人内容
 workspace/
 
+# 本地产品设计与内部开发参考；不上传到公开仓库
+product/
+
 # 本地上传、Agent 状态和环境变量
 .uploads/
 .agents/
@@ -9,6 +12,7 @@ workspace/
 !.env.example
 
 # 运行缓存与临时文件
+tmp/
 __pycache__/
 *.py[cod]
 *.tmp

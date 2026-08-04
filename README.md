@@ -30,9 +30,9 @@
 ## 开始使用
 
 1. 克隆仓库，在项目根目录打开能读取和修改本地文件的 AI Agent。
-2. 把 [初始化说明](docs/setup.md) 中的启动提示词交给 Agent，并说明你现在最想完成的任务。
-3. Agent 按需读取一个公共 `roles/` 模板，在 `workspace/` 建立材料目录和对应的个人 Skill；不要求一开始配置全部模块。
-4. 提供当前任务必需的简历、偏好、JD 或进度记录；如需飞书，再按 [飞书配置](docs/feishu-setup.md) 接入。
+2. 把 [初始化说明](knowledge/guides/setup.md) 中的启动提示词交给 Agent，并说明你现在最想完成的任务。
+3. Agent 按需读取一个公共 `knowledge/roles/` 模板，在 `workspace/` 建立材料目录和对应的个人 Skill；不要求一开始配置全部模块。
+4. 提供当前任务必需的简历、偏好、JD 或进度记录；如需飞书，再按 [飞书配置](knowledge/guides/feishu-setup.md) 接入。
 5. 先跑一个小批次或一个真实岗位，检查结果后再扩大范围。
 6. 每轮结束时，让 Agent 更新结构化数据、当天的 run 简报和已经验证的个人 Skill 规则。
 
@@ -40,14 +40,16 @@
 
 | 你现在要做什么 | 阅读位置 |
 |---|---|
-| 第一次使用，从空仓库跑通一轮 | [初始化说明](docs/setup.md) |
-| 理解推荐、投递、面试如何衔接，以及数据放在哪里 | [求职数据流](docs/data-flow.md) |
-| 复制一段提示词直接交给 Agent | [使用指南与提示词](docs/usage-guide.md) |
-| 接入个人飞书多维表格 | [飞书配置](docs/feishu-setup.md) |
-| 查看某个角色应做什么、边界在哪里 | [`roles/`](roles/) 中对应的角色模板 |
-| 查看个人工作区和最小 Skill 的公开示例 | [`workspace.example/`](workspace.example/) |
+| 浏览全部公开指南、角色和模板 | [公共知识库](knowledge/) |
+| 第一次使用，从空仓库跑通一轮 | [初始化说明](knowledge/guides/setup.md) |
+| 理解推荐、投递、面试如何衔接，以及数据放在哪里 | [求职数据流](knowledge/guides/data-flow.md) |
+| 复制一段提示词直接交给 Agent | [使用指南与提示词](knowledge/guides/usage-guide.md) |
+| 接入个人飞书多维表格 | [飞书配置](knowledge/guides/feishu-setup.md) |
+| 查看某个角色应做什么、边界在哪里 | [`knowledge/roles/`](knowledge/roles/) 中对应的角色模板 |
+| 查看可复制的画像和配置模板 | [`knowledge/templates/`](knowledge/templates/) |
+| 查看个人工作区和最小 Skill 的公开示例 | [`knowledge/workspace-example/`](knowledge/workspace-example/) |
 
-`docs/` 只解释如何搭建和使用；`roles/` 只定义公共角色工作流；真实材料、个人规则和运行成果全部进入 `workspace/`。用户不需要按顺序读完所有文档，Agent 只读取当前任务需要的部分。
+`knowledge/` 是公开且可供本地 Agent/RAG 检索的知识库，统一保存使用指南、角色、模板和示例；真实材料、个人规则和运行成果全部进入 `workspace/`。用户不需要按顺序读完所有文档，Agent 只读取当前任务需要的部分。
 
 ## 个人工作流如何逐步长出来
 
@@ -57,7 +59,7 @@
 - `workspace/data/`、飞书和岗位准备目录：逐条记录、证据、CSV/JSON、候选岗位和其他结构化成果。
 - `workspace/runs/`：每轮生产交付的人类可读简报。用 `YYYY-MM-DD-主题.md` 命名，记录本轮做了什么、脚本关键结果、写入了什么、当前状态、异常和下一步。
 
-例如，第一次筛岗位时，Agent 从公共推荐官模板生成本地 Skill；岗位明细进入数据表，本轮数量与待办进入当天 run，而跨批次有效的筛选纠偏再合并回 Skill。详细规则参见 [求职数据流](docs/data-flow.md)，生成方法参见 [初始化说明](docs/setup.md)。
+例如，第一次筛岗位时，Agent 从公共推荐官模板生成本地 Skill；岗位明细进入数据表，本轮数量与待办进入当天 run，而跨批次有效的筛选纠偏再合并回 Skill。详细规则参见 [求职数据流](knowledge/guides/data-flow.md)，生成方法参见 [初始化说明](knowledge/guides/setup.md)。
 
 ## 项目结构
 
@@ -65,10 +67,7 @@
 .
 ├─ README.md
 ├─ AGENTS.md
-├─ docs/                 # 初始化、数据流和使用说明
-├─ roles/                # 推荐官、求职秘书、面试教练
-├─ templates/            # 可复制的空白配置
-├─ workspace.example/    # 个人工作区示例说明
+├─ knowledge/            # 公开指南、角色、模板和工作区示例
 └─ workspace/            # 实际使用数据、个人 Skill 与运行简报，默认忽略
 ```
 

@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>你的 AI 求职搭子</strong><br>
-  筛岗位、记进度、练面试，按需选用。
+  筛选岗位、跟进投递、准备面试。
 </p>
 
 <p align="center">
@@ -29,36 +29,48 @@
 
 助手会分开列出面试安排和未提交的申请，提醒你核对具体时间。
 
-### [准备面试](knowledge/workspace-example/skills/personal-interview-coach/SKILL.md)　20 分钟先练什么？
+### [准备面试](knowledge/workspace-example/skills/personal-interview-coach/SKILL.md)　这个岗位会考什么？
 
-> 明天面试活动运营。遇到“到场率下降”我只会说多发提醒。先让我答，再追问。
+> 我要面试一家本地生活平台的活动运营岗。职责里提到了招募用户、管理现场和复盘活动效果。帮我查查这个行业怎么做活动、同类岗位问过什么，以及我该补哪些专业知识。
 
-助手会先出一道题，等你答完再追问。想看示范，可以直接说“这一题你会怎么答？”
+助手会整理一份[岗位备考清单](knowledge/templates/岗位准备模板.md)，把每道重点题和它背后的业务、知识点、可能的追问放在一起。
+
+## 怎样准备一个岗位
+
+**先弄懂业务。** 以线下活动为例，平台关心报名的人有没有到场，商家还关心到场的人有没有消费。先弄清谁在意什么、每一步怎样记录，才知道“活动效果好”该看哪些数据。
+
+**再查同岗面经。** 把招聘通知、职位描述（JD）和手里的截图交给助手。它会核对官方说明，主动查找同岗同轮的公开面经，合并重复转帖。候选人遇到过的原题和根据职责推演的练习题会分开标注。
+
+**最后按题补知识。** 每道重点题都标出为什么值得准备、要先学什么，以及面试官可能怎样追问。
 
 <details>
-<summary><strong>展开看一轮模拟对话</strong></summary>
+<summary><strong>看一份示例 · 活动运营岗该准备哪几道题？</strong></summary>
 
-**面试官**　两场活动报名人数相同，第二场到场人数少了三成。你最先核对哪两件事？
+以下问题来自虚构岗位的职责推演，没有引用真实面经。
 
-**你**　我会先查提醒发没发到，再问没来的人是什么原因。
+**优先准备 · 报名人数涨了，到场人数没变，怎么查？**
 
-**面试官**　如果第二场临时开了一个免扫码入口，你怎么判断有多少人其实到场了？
+先弄懂报名、取消、签到各自怎么算。再区分是漏记了到场人数，还是新渠道带来了更多低意向报名。追问可能是“两个渠道的到场率都提高了，总体还会下降吗？”
 
-**教练点评**　你提到了可以核实的提醒记录，但把“没扫码”当成了“没到场”。再答一次，先讲怎样用入口计数和人工签到交叉核对。
+**优先准备 · 怎么判断一条提醒真的有效？**
 
-[看完整的 20 分钟演练与复盘 →](knowledge/articles/interview-practice.md)
+先学会选取可比较的人群，再设计对照。追问可能是“主动订阅提醒的人本来就更愿意参加，怎么排除这个影响？”
+
+**延伸准备 · 商家说现场很热闹，为什么不愿再办？**
+
+沿着到场、消费和复购去找证据，分清平台和商家的目标。没有交易数据时，说明需要再向谁核实什么。
 
 </details>
 
-## 面试专项练习
+[查面经](knowledge/workspace-example/skills/interview-research/SKILL.md) · [补专业知识](knowledge/workspace-example/skills/interview-knowledge/SKILL.md) · [讲项目](knowledge/workspace-example/skills/interview-cases/SKILL.md) · [模拟追问](knowledge/workspace-example/skills/interview-practice/SKILL.md) · [面后复盘](knowledge/workspace-example/skills/interview-review/SKILL.md)
 
-只想练一项？直接打开对应的 Skill 就能开始。
+## 遇到陌生概念，怎么讲清楚？
 
-- [搜面经](knowledge/workspace-example/skills/interview-research/SKILL.md)　查同岗同轮的经验，合并转载，区分原题和推演题。
-- [补知识](knowledge/workspace-example/skills/interview-knowledge/SKILL.md)　把一个概念讲清楚，再用反例和变式检验理解。
-- [讲项目](knowledge/workspace-example/skills/interview-cases/SKILL.md)　分清团队成果和个人贡献，把真实经历讲具体。
-- [练口答](knowledge/workspace-example/skills/interview-practice/SKILL.md)　一次只练一道题，根据你的回答继续追问。
-- [做复盘](knowledge/workspace-example/skills/interview-review/SKILL.md)　对照原答和改答，留一道下次检验的题。
+备考时碰到一个完全不懂的点，可以单独花 **10–20 分钟**。先用一个例子弄懂原理，合上答案用自己的话讲一遍，再换个条件试试。
+
+> 我第一次听说辛普森悖论。请用活动到场率举例，带我算一次。然后让我用一分钟解释给面试官听，最后换一道题检查我是否真的懂了。
+
+[看完整示范 · 两个渠道都变好了，为什么总体反而变差？](knowledge/articles/interview-practice.md)
 
 ## 在本地长期使用
 
@@ -79,9 +91,9 @@
 ---
 
 <p align="center">
-  <a href="knowledge/README.md">知识库与模板</a> ·
-  <a href="knowledge/guides/usage-guide.md">常用提示词</a> ·
-  <a href="knowledge/guides/data-flow.md">模块交接</a> ·
-  <a href="AGENTS.md">Agent 指令</a> ·
+  <a href="knowledge/README.md">知识库</a> ·
+  <a href="knowledge/guides/usage-guide.md">提示词</a> ·
+  <a href="knowledge/guides/data-flow.md">交接</a> ·
+  <a href="AGENTS.md">指令</a> ·
   <a href="LICENSE">MIT</a>
 </p>

@@ -12,7 +12,7 @@
 
 - [首次使用、旧表导入与升级](guides/setup.md)
 - [按场景复制提示词](guides/usage-guide.md)
-- [演练文章 · 面试只剩 20 分钟，怎样把一道题练到能追问？](articles/interview-practice.md)
+- [单题示范 · 两个渠道都变好了，为什么总体反而变差？](articles/interview-practice.md)
 - [个人目录示例](workspace-example/README.md) · [飞书配置](guides/feishu-setup.md) · [字段参考](templates/飞书表格字段.md)
 
 ## 维护公开内容

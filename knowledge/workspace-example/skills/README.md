@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [推荐官](personal-job-recommender/SKILL.md) | 一条 JD 或想做的事 | 核验、匹配和待问项 |
 | [求职秘书](personal-job-secretary/SKILL.md) | 一条消息或几行旧表 | 状态变化与下一步 |
-| [面试教练](personal-interview-coach/SKILL.md) | 岗位与可用时间 | 本轮优先级、题目地图与练习 |
+| [面试教练](personal-interview-coach/SKILL.md) | 岗位职责与业务方向 | 行业背景、同岗考题与专业知识清单 |
 
 ## 面试专项
 

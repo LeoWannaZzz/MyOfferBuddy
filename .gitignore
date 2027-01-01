@@ -7,6 +7,7 @@ product/
 # 本地上传、Agent 状态和环境变量
 .uploads/
 .agents/
+.codex/
 .env
 .env.*
 !.env.example

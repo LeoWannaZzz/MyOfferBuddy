@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>你的 AI 求职搭子</strong><br>
-  筛选岗位、跟进投递、准备面试。
+  筛选岗位、管理投递、准备面试。
 </p>
 
 ## 如何开始
@@ -36,7 +36,7 @@
 
 > 甲公司的编辑岗约了周五一面，乙公司的申请只存了草稿。帮我整理一下。
 
-助手会分开列出面试安排和未提交的申请，提醒你核对具体时间。
+你自己提交申请。助手可以用本地表格或飞书记录进度、查重和整理待办。草稿会单独列出，只有你确认提交或提供成功回执，才记为已投。
 
 ### [准备面试](knowledge/workspace-example/skills/personal-interview-coach/SKILL.md)　这个岗位会考什么？
 
@@ -86,7 +86,7 @@
 有旧表格、面试通知或个人 Skill？先看[导入与续用指南](knowledge/guides/setup.md)。从一条记录开始，确认字段和去重方式后再批量导入。[飞书](knowledge/guides/feishu-setup.md)可选。
 
 > [!NOTE]
-> 个人资料放在本地 [`workspace/`](knowledge/workspace-example/README.md)，仓库默认忽略这个目录。发给 AI 前请移除联系方式、证件号和私有链接。整理材料不代表授权助手提交申请或联系招聘方。
+> 个人资料放在本地 [`workspace/`](knowledge/workspace-example/README.md)，仓库默认忽略这个目录。发给 AI 前请移除联系方式、证件号和私有链接。本项目不代投，也不联系招聘方。
 
 ---
 

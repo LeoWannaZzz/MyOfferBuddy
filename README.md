@@ -1,80 +1,99 @@
-# My Offer Buddy
+<p align="center">
+  <img src="knowledge/assets/wordmark.svg" width="100%" alt="My Offer Buddy">
+</p>
 
-> 你的个人 AI 求职搭子
+<p align="center">
+  <strong>你的 AI 求职搭子</strong><br>
+  筛选岗位、跟进投递、准备面试。
+</p>
 
-一套由 AI Agent 驱动、可以自由定制的求职工作流骨架。
+<p align="center">
+  <a href="knowledge/roles/推荐官.md">岗位筛选</a>　·　
+  <a href="knowledge/roles/求职秘书.md">投递管理</a>　·　
+  <a href="knowledge/roles/面试教练.md">面试准备</a>
+</p>
 
-这个项目不提供固定的软件系统，也不要求用户采用完全相同的流程。仓库中的 Markdown 文档用于描述一套经过真实求职过程验证的推荐做法；用户可以选择其中需要的模块，再让自己的 AI Agent 按实际情况建立表格、生成脚本和整理材料。
+## 今天想先做什么？
 
-仓库提供的是起点，不是成品。真正属于每个用户的求职画像、岗位数据、工作方式和经验积累，都由用户与自己的 Agent 在 `workspace/` 中逐步生成。流程可以按个人需求增删，提示词可以改写，飞书也只是可选工具。
+点开下方任一 Skill，把文件全文和对应的示例一起发给 AI 助手。示例均为虚构，无需上传简历或配置飞书。
 
-## 可以做什么
+### [筛选岗位](knowledge/workspace-example/skills/personal-job-recommender/SKILL.md)　这份工作值得投吗？
 
-- **推荐官**：整理岗位来源，筛选和评估值得关注的机会。
-- **求职秘书**：记录投递，维护进度、截止时间和下一步动作。
-- **面试教练**：围绕真实岗位准备面试、模拟练习并完成复盘。
+> 我想做用户研究，可以短期出差。岗位写着“定期走访异地客户”，帮我判断要不要投。
 
-三个模块可以串联，也可以单独使用。你可以从找岗位开始，也可以直接把已经投递或即将面试的岗位交给 Agent。
+助手会区分已知条件和待确认的风险，再给你一句可以直接问招聘方的话。
 
-## 数据放在哪里
+### [管理投递](knowledge/workspace-example/skills/personal-job-secretary/SKILL.md)　哪些事需要跟进？
 
-项目支持两种简单方式：
+> 甲公司的编辑岗约了周五一面，乙公司的申请只存了草稿。帮我整理一下。
 
-- **本地工作区**：Agent 在 `workspace/` 中生成 Markdown、CSV、脚本和其他材料。
-- **飞书**：使用多维表格保存求职画像、候选岗位和投递进度；长篇材料仍可保存在本地。
+助手会分开列出面试安排和未提交的申请，提醒你核对具体时间。
 
-飞书是推荐选项，但不是使用其他模块的前提。本项目不维护其他后端适配。
+### [准备面试](knowledge/workspace-example/skills/personal-interview-coach/SKILL.md)　这个岗位会考什么？
 
-`workspace/` 保存用户的简历、配置、凭据、运行数据和个性化 Skill，默认不会提交到 Git。公开仓库只保存去个性化的工作流骨架和空白模板。
+> 我要面试一家本地生活平台的活动运营岗。职责里提到了招募用户、管理现场和复盘活动效果。帮我查查这个行业怎么做活动、同类岗位问过什么，以及我该补哪些专业知识。
 
-## 开始使用
+助手会整理一份[岗位备考清单](knowledge/templates/岗位准备模板.md)，把每道重点题和它背后的业务、知识点、可能的追问放在一起。
 
-1. 克隆仓库，在项目根目录打开能读取和修改本地文件的 AI Agent。
-2. 把 [初始化说明](knowledge/guides/setup.md) 中的启动提示词交给 Agent，并说明你现在最想完成的任务。
-3. Agent 按需读取一个公共 `knowledge/roles/` 模板，在 `workspace/` 建立材料目录和对应的个人 Skill；不要求一开始配置全部模块。
-4. 提供当前任务必需的简历、偏好、JD 或进度记录；如需飞书，再按 [飞书配置](knowledge/guides/feishu-setup.md) 接入。
-5. 先跑一个小批次或一个真实岗位，检查结果后再扩大范围。
-6. 每轮结束时，让 Agent 更新结构化数据、当天的 run 简报和已经验证的个人 Skill 规则。
+## 怎样准备一个岗位
 
-## 文档导航
+**先弄懂业务。** 以线下活动为例，平台关心报名的人有没有到场，商家还关心到场的人有没有消费。先弄清谁在意什么、每一步怎样记录，才知道“活动效果好”该看哪些数据。
 
-| 你现在要做什么 | 阅读位置 |
-|---|---|
-| 浏览全部公开指南、角色和模板 | [公共知识库](knowledge/) |
-| 第一次使用，从空仓库跑通一轮 | [初始化说明](knowledge/guides/setup.md) |
-| 理解推荐、投递、面试如何衔接，以及数据放在哪里 | [求职数据流](knowledge/guides/data-flow.md) |
-| 复制一段提示词直接交给 Agent | [使用指南与提示词](knowledge/guides/usage-guide.md) |
-| 接入个人飞书多维表格 | [飞书配置](knowledge/guides/feishu-setup.md) |
-| 查看某个角色应做什么、边界在哪里 | [`knowledge/roles/`](knowledge/roles/) 中对应的角色模板 |
-| 查看可复制的画像和配置模板 | [`knowledge/templates/`](knowledge/templates/) |
-| 查看个人工作区和最小 Skill 的公开示例 | [`knowledge/workspace-example/`](knowledge/workspace-example/) |
+**再查同岗面经。** 把招聘通知、职位描述（JD）和手里的截图交给助手。它会核对官方说明，主动查找同岗同轮的公开面经，合并重复转帖。候选人遇到过的原题和根据职责推演的练习题会分开标注。
 
-`knowledge/` 是公开且可供本地 Agent/RAG 检索的知识库，统一保存使用指南、角色、模板和示例；真实材料、个人规则和运行成果全部进入 `workspace/`。用户不需要按顺序读完所有文档，Agent 只读取当前任务需要的部分。
+**最后按题补知识。** 每道重点题都标出为什么值得准备、要先学什么，以及面试官可能怎样追问。
 
-## 个人工作流如何逐步长出来
+<details>
+<summary><strong>看一份示例 · 活动运营岗该准备哪几道题？</strong></summary>
 
-实际使用产生的内容分成三层：
+以下问题来自虚构岗位的职责推演，没有引用真实面经。
 
-- `workspace/skills/`：长期有效的个人偏好、判断口径和可复用工作方法。尽量每个角色只维护一个 `SKILL.md`；内容确实很长时再增加少量 reference。
-- `workspace/data/`、飞书和岗位准备目录：逐条记录、证据、CSV/JSON、候选岗位和其他结构化成果。
-- `workspace/runs/`：每轮生产交付的人类可读简报。用 `YYYY-MM-DD-主题.md` 命名，记录本轮做了什么、脚本关键结果、写入了什么、当前状态、异常和下一步。
+**优先准备 · 报名人数涨了，到场人数没变，怎么查？**
 
-例如，第一次筛岗位时，Agent 从公共推荐官模板生成本地 Skill；岗位明细进入数据表，本轮数量与待办进入当天 run，而跨批次有效的筛选纠偏再合并回 Skill。详细规则参见 [求职数据流](knowledge/guides/data-flow.md)，生成方法参见 [初始化说明](knowledge/guides/setup.md)。
+先弄懂报名、取消、签到各自怎么算。再区分是漏记了到场人数，还是新渠道带来了更多低意向报名。追问可能是“两个渠道的到场率都提高了，总体还会下降吗？”
 
-## 项目结构
+**优先准备 · 怎么判断一条提醒真的有效？**
+
+先学会选取可比较的人群，再设计对照。追问可能是“主动订阅提醒的人本来就更愿意参加，怎么排除这个影响？”
+
+**延伸准备 · 商家说现场很热闹，为什么不愿再办？**
+
+沿着到场、消费和复购去找证据，分清平台和商家的目标。没有交易数据时，说明需要再向谁核实什么。
+
+</details>
+
+[查面经](knowledge/workspace-example/skills/interview-research/SKILL.md) · [补专业知识](knowledge/workspace-example/skills/interview-knowledge/SKILL.md) · [讲项目](knowledge/workspace-example/skills/interview-cases/SKILL.md) · [模拟追问](knowledge/workspace-example/skills/interview-practice/SKILL.md) · [面后复盘](knowledge/workspace-example/skills/interview-review/SKILL.md)
+
+## 遇到陌生概念，怎么讲清楚？
+
+备考时碰到一个完全不懂的点，可以单独花 **10–20 分钟**。先用一个例子弄懂原理，合上答案用自己的话讲一遍，再换个条件试试。
+
+> 我第一次听说辛普森悖论。请用活动到场率举例，带我算一次。然后让我用一分钟解释给面试官听，最后换一道题检查我是否真的懂了。
+
+[看完整示范 · 两个渠道都变好了，为什么总体反而变差？](knowledge/articles/interview-practice.md)
+
+## 在本地长期使用
+
+下载或克隆仓库，在项目根目录打开能读取文件的 Agent，复制这段话开始。
 
 ```text
-.
-├─ README.md
-├─ AGENTS.md
-├─ knowledge/            # 公开指南、角色、模板和工作区示例
-└─ workspace/            # 实际使用数据、个人 Skill 与运行简报，默认忽略
+请读 AGENTS.md，带我开始。
+先问我今天想解决哪件事。
+每轮最多问两个问题，已有信息直接用。
+先试做一次，再根据反馈保存长期偏好。
 ```
 
-## 当前状态
+有旧表格、面试通知或个人 Skill？可以[导入现有资料](knowledge/guides/setup.md)，也可以[接入飞书](knowledge/guides/feishu-setup.md)。
 
-这套骨架正在真实求职流程中持续打磨。文档提供的是起点和参考，而不是不可修改的规范。实际效果会受到用户提供的信息、所用 Agent、模型能力以及用户对工作流的调整影响。
+> [!NOTE]
+> 个人资料放在本地 [`workspace/`](knowledge/workspace-example/README.md)，仓库默认忽略这个目录。发给 AI 前请移除联系方式、证件号和私有链接。整理材料不代表授权助手提交申请或联系招聘方。
 
-## License
+---
 
-本项目采用 [MIT License](LICENSE)。你可以使用、修改和分享这套骨架；请保留原始版权和许可证声明。
+<p align="center">
+  <a href="knowledge/README.md">知识库</a> ·
+  <a href="knowledge/guides/usage-guide.md">提示词</a> ·
+  <a href="knowledge/guides/data-flow.md">交接</a> ·
+  <a href="AGENTS.md">指令</a> ·
+  <a href="LICENSE">MIT</a>
+</p>

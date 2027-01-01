@@ -1,17 +1,22 @@
-# My Offer Buddy 公共知识库
+# My Offer Buddy 使用目录
 
-这里集中保存需要向用户公开、也允许本地 Agent 或 RAG 检索的材料。根目录 `README.md` 是项目入口；本目录提供具体的使用说明、工作流模板和初始化资产。
+第一次使用从[项目首页](../README.md)选一个任务。只想复制一份提示词，打开[全部 Skills](workspace-example/skills/README.md)。
 
-## 目录
+| 模块 | 从哪里开始 | 可选的空白模板与进阶内容 |
+| --- | --- | --- |
+| 岗位筛选 | [推荐官](roles/推荐官.md) | [求职画像](templates/求职画像模板.md) · [候选表头](templates/候选岗位.csv) · [批量核验与回测](guides/batch-screening.md) |
+| 进度管理 | [求职秘书](roles/求职秘书.md) | [投递表头](templates/投递追踪.csv) · [数据交接](guides/data-flow.md) |
+| 面试准备 | [面试教练](roles/面试教练.md) | [岗位页](templates/岗位准备模板.md) · [知识卡](templates/知识卡模板.md) · [案例](templates/案例模板.md) · [复盘](templates/面试复盘模板.md) |
 
-- [`guides/`](guides/)：初始化、数据流、使用提示词和飞书配置说明。
-- [`roles/`](roles/)：推荐官、求职秘书和面试教练的公共工作流模板。
-- [`templates/`](templates/)：求职画像、飞书字段和配置空白模板。
-- [`workspace-example/`](workspace-example/)：个人工作区和个性化 Skill 示例。
+## 从材料开始
 
-## 内容边界
+- [首次使用、旧表导入与升级](guides/setup.md)
+- [按场景复制提示词](guides/usage-guide.md)
+- [单题示范 · 两个渠道都变好了，为什么总体反而变差？](articles/interview-practice.md)
+- [个人目录示例](workspace-example/README.md) · [飞书配置](guides/feishu-setup.md) · [字段参考](templates/飞书表格字段.md)
 
-- 这里不保存真实简历、求职偏好、岗位数据、凭据或个人运行结果；这些内容进入根目录 `workspace/`。
-- 公共材料是可修改的推荐起点，不是所有用户必须照搬的固定规范。
-- Agent 应只读取当前任务需要的文件；无需每次把整个知识库放入上下文。
-- 本地 `product/` 中的产品和技术设计不属于用户知识库，也不进入默认 RAG 索引。
+## 维护公开内容
+
+`roles/` 给读者选入口和看首轮结果，`workspace-example/skills/` 放可独立使用的操作步骤，`templates/` 放空白结构，`guides/` 解释共用流程，`articles/` 用虚构材料演示。维护方法时先改对应 Skill，再核对入口和例子。
+
+将私人实践提炼成公共内容时，从空白页重写问题、判断方法和验收标准。不要直接复制个人文件后替换姓名。检查城市组合、公司清单、具体履历、薪资偏好、招聘批次、独有项目、链接参数、截图和本地路径。真实内容只留在个人工作区。

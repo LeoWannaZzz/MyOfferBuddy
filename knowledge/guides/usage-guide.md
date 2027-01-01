@@ -1,6 +1,6 @@
 # 可以直接复制的提示词
 
-在项目里先发“读 AGENTS.md”。纯聊天选择[一份对应的 Skill](../workspace-example/skills/README.md)附上，再按需要复制一句。括号中的信息可省略。
+第一次在项目里使用，发「请读 AGENTS.md，启动 Onboarding，带我初始化本地个人 workspace。」[查看首次引导](setup.md)。只用聊天时，附上[对应 Skill](../workspace-example/skills/README.md)全文和下面的一句话即可。
 
 ## 岗位筛选
 

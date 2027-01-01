@@ -4,6 +4,7 @@
 
 | 本地位置 | 保存的内容 |
 | --- | --- |
+| `workspace/START.md` | [首次引导](skills/onboarding/SKILL.md)的进度、已确认的目标、资料相对路径和下次要做的事 |
 | `workspace/skills/<名称>/SKILL.md` | 从[公开 Skills](skills/README.md)选择一份同名文件，加入已确认的长期规则 |
 | `workspace/profile/` | 个人简历、方向画像和网申资料底稿 |
 | `workspace/data/` | 线索、候选、投递追踪和逐条核验证据 |

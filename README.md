@@ -4,18 +4,27 @@
 
 <p align="center">
   <strong>你的 AI 求职搭子</strong><br>
-  筛选岗位、跟进投递、准备面试。
+  筛选岗位、管理投递、准备面试。
 </p>
 
-<p align="center">
-  <a href="knowledge/roles/推荐官.md">岗位筛选</a>　·　
-  <a href="knowledge/roles/求职秘书.md">投递管理</a>　·　
-  <a href="knowledge/roles/面试教练.md">面试准备</a>
-</p>
+## 如何开始
 
-## 今天想先做什么？
+**第一次用，推荐先做 [Onboarding](knowledge/workspace-example/skills/onboarding/SKILL.md)。** 下载并解压仓库，或用 Git 克隆。用能读写文件的 AI 助手打开包含 `AGENTS.md` 的文件夹，发这两行：
 
-点开下方任一 Skill，把文件全文和对应的示例一起发给 AI 助手。示例均为虚构，无需上传简历或配置飞书。
+```text
+请读 AGENTS.md，启动 Onboarding。
+带我初始化本地个人 workspace。
+```
+
+助手会先问「你想先筛岗位、管理投递，还是准备面试？」选一项，给一条脱敏材料就可以。还没想好，也可以让它带你选。
+
+它会把你确认的目标和资料位置记在本地 `workspace/START.md`，带你做出第一份结果。下次说「读 AGENTS.md，继续上次的任务」。打开文件夹本身不会启动对话。
+
+**只用聊天？** 把 [Onboarding 全文](knowledge/workspace-example/skills/onboarding/SKILL.md) 发给助手，说「带我开始，只在对话里用」。没有文件权限也能拿到可复制的结果和接续摘要。
+
+## 直接用一个模块
+
+已有明确任务，可以跳过初始化。下列示例均为虚构。纯聊天时，把对应 Skill 全文和示例一起发给助手。
 
 ### [筛选岗位](knowledge/workspace-example/skills/personal-job-recommender/SKILL.md)　这份工作值得投吗？
 
@@ -27,7 +36,7 @@
 
 > 甲公司的编辑岗约了周五一面，乙公司的申请只存了草稿。帮我整理一下。
 
-助手会分开列出面试安排和未提交的申请，提醒你核对具体时间。
+你自己提交申请。助手可以用本地表格或飞书记录进度、查重和整理待办。草稿会单独列出，只有你确认提交或提供成功回执，才记为已投。
 
 ### [准备面试](knowledge/workspace-example/skills/personal-interview-coach/SKILL.md)　这个岗位会考什么？
 
@@ -72,21 +81,12 @@
 
 [看完整示范 · 两个渠道都变好了，为什么总体反而变差？](knowledge/articles/interview-practice.md)
 
-## 在本地长期使用
+## 把已有资料带进来
 
-下载或克隆仓库，在项目根目录打开能读取文件的 Agent，复制这段话开始。
-
-```text
-请读 AGENTS.md，带我开始。
-先问我今天想解决哪件事。
-每轮最多问两个问题，已有信息直接用。
-先试做一次，再根据反馈保存长期偏好。
-```
-
-有旧表格、面试通知或个人 Skill？可以[导入现有资料](knowledge/guides/setup.md)，也可以[接入飞书](knowledge/guides/feishu-setup.md)。
+有旧表格、面试通知或个人 Skill？先看[导入与续用指南](knowledge/guides/setup.md)。从一条记录开始，确认字段和去重方式后再批量导入。[飞书](knowledge/guides/feishu-setup.md)可选。
 
 > [!NOTE]
-> 个人资料放在本地 [`workspace/`](knowledge/workspace-example/README.md)，仓库默认忽略这个目录。发给 AI 前请移除联系方式、证件号和私有链接。整理材料不代表授权助手提交申请或联系招聘方。
+> 个人资料放在本地 [`workspace/`](knowledge/workspace-example/README.md)，仓库默认忽略这个目录。发给 AI 前请移除联系方式、证件号和私有链接。本项目不代投，也不联系招聘方。
 
 ---
 

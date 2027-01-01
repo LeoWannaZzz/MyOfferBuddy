@@ -1,6 +1,6 @@
 # My Offer Buddy 使用目录
 
-第一次使用从[项目首页](../README.md)选一个任务。只想复制一份提示词，打开[全部 Skills](workspace-example/skills/README.md)。
+首次使用推荐 [Onboarding](workspace-example/skills/onboarding/SKILL.md)，由助手引导选择任务、导入资料和建立个人工作区。也可直接从[全部 Skills](workspace-example/skills/README.md)选一项。
 
 | 模块 | 从哪里开始 | 可选的空白模板与进阶内容 |
 | --- | --- | --- |
